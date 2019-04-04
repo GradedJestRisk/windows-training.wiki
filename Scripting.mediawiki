@@ -1,3 +1,10 @@
 = General =
+
 = Batch file =
+
+== Environment variable ==
+Overview:
+* get values of one variable: <code> SET <VARIABLE_NAME> </code>, eg:<code> SET PATH </code>
+* get values of all: <code> SET </code>
+
 = Powershell =
