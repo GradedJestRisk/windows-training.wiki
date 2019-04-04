@@ -3,6 +3,7 @@ SDK installer for Windows
 = General =
 
 Handful:
+* install Scoop (from PowerShell CLI): <code> iex (new-object net.webclient).downloadstring('https://get.scoop.sh') </code>
 * check installed apps <code> scoop list </code>
 * check if <APP> available and get bucketsping : <code> scoop search <APP> </code>
 * add bucket (if not already added): <code> scoop bucket add extras </code>
