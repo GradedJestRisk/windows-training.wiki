@@ -2,9 +2,17 @@
 
 = Batch file =
 
+== Variable ==
+Overview:
+* get values of one variable: <code> ECHO %<VARIABLE_NAME>% </code>, eg:<code> ECHO %PATH% </code>
+* get values of all: <code> SET </code>
+* append <code> SET <VARIABLE_NAME> = %<VARIABLE_NAME>%<VALUE>, eg; <code> SET PATH = %PATH%;%JAVA_HOME%/bin</code>
+
 == Environment variable ==
 Overview:
 * get values of one variable: <code> SET <VARIABLE_NAME> </code>, eg:<code> SET PATH </code>
 * get values of all: <code> SET </code>
+* set value inside process: <code> SET <VARIABLE_NAME>=<VARIABLE_VALUE> </code>, eg:<code> SET PATH=C:\WINDOWS </code>
+* set value for all new processes: <code> SET <VARIABLE_NAME> <VARIABLE_VALUE> /M </code>, eg:<code> SETX PATH C:\WINDOWS /M </code>
 
 = Powershell =
