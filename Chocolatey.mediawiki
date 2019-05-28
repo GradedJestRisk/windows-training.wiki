@@ -12,6 +12,7 @@ Steps:
 
 Handful:
 * get installed app: <code> clist -li </code>
+* bin location <code> C:\ProgramData\chocolatey\bin </code>
 * search for available app:<code> choco search <APPLICATION_NAME> </code>
 * install app <code> choco install <APPLICATION_NAME> </code>
 * upgrade app <code> choco upgrade <APPLICATION_NAME> </code>
