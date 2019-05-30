@@ -1,5 +1,9 @@
 Package manager, see [https://0install.de/about/product-comparison/ here]
 
+Most important thing are:
+* you get latest release without any manual actions (OK for most apps);
+* speed up any new machine setup.
+
 = Install =
 Steps:
 * start Powershell CLI with adminstrator rights
