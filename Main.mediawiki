@@ -20,7 +20,7 @@ C:\Program Files\Java\jdk-10.0.1
 
 Windows general-purose:
 * Copy/paste: Ditto & textify
-* Taskbar: 7+
+* Taskbar: 7+ (settings in HKEY_CURRENT_USER\Software\7 Taskbar Tweaker)
 
 = Outlook 365 =
 Search for content and send-to
