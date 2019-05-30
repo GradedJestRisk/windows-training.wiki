@@ -4,6 +4,8 @@ Most important thing are:
 * you get latest release without any manual actions (OK for most apps);
 * speed up any new machine setup.
 
+Next step would be to store all settings in cloud and synchronise them.
+
 = Install =
 Steps:
 * start Powershell CLI with adminstrator rights
