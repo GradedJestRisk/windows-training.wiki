@@ -4,7 +4,7 @@ Most important thing are:
 * you get latest release without any manual actions (OK for most apps);
 * speed up any new machine setup.
 
-Next step would be to store all settings in cloud and synchronise them.
+Next step would be to store all settings in cloud and synchronise them (Notepad++ has such a feature), all in one place instead of relying on vendors (ex: Mozilla/Google).
 
 = Install =
 Steps:
