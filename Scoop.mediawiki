@@ -14,3 +14,10 @@ Handful:
 
 = Repositories =
 Main in <code>$HOME/scoop/apps/</code>
+
+= Java =
+<pre>
+scoop bucket add java
+scoop install openjdk
+java -version
+</pre>
