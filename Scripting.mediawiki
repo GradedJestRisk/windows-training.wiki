@@ -1,4 +1,6 @@
 = General =
+Useful tools:
+* get executable location: <code> where <APP_NAME> </code>
 
 = Batch file =
 
