@@ -10,8 +10,7 @@ Next step would be to store all settings in cloud and synchronise them (Notepad+
 Steps:
 * start Powershell CLI with adminstrator rights
 * run <code> Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1')) </code>
-* type <cod
-Aute> choco </code>, you'll get <code> Chocolatey v0.10.13 </code>
+* type <code> choco </code>, you'll get <code> Chocolatey v0.10.13 </code>
 * type <code> choco feature enable -n allowGlobalConfirmation </code>
 * enable auto-upgrade (schedule task) <code> choco install choco-upgrade-all-at-startup </code>
  
