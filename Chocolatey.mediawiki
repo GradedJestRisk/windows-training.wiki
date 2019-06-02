@@ -1,8 +1,8 @@
-Package manager, see [https://0install.de/about/product-comparison/ here]
+Package manager, Windows only.
 
-Most important thing are:
-* you get latest release without any manual actions (OK for most apps);
-* speed up any new machine setup, see [ https://github.com/GradedJestRisk/windows-training/blob/master/Chocolatey/install_desktop.ps1 full script here].
+Bullet points:
+* get the latest release without any manual actions (OK for most apps);
+* script to enable fast new machine setup, sample script [ https://github.com/GradedJestRisk/windows-training/blob/master/Chocolatey/install_desktop.ps1  here].
 
 Next step would be to store all settings in cloud and synchronise them (Notepad++ has such a feature), all in one place instead of relying on vendors (ex: Mozilla/Google).
 
