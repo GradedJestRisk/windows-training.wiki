@@ -1,0 +1,5 @@
+= General =
+Overview:
+* <code> git config --global credential.helper wincred </code>
+* save credentials for one month <code> git config --global credential.helper 'cache --timeout=2592000' </code>
+* [https://github.com/sauter-hq/git-guidelines/wiki/Windows-gitbash-save-ssh-passphrase passphrase]
