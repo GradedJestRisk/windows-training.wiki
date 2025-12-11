@@ -28,12 +28,12 @@ scoop config rm proxy
 
 General
 * check installed apps `scoop list`
-* check if <APP> available and get buckets : `scoop search <APP> `
 * add bucket (if not already added): `scoop bucket add extras `
 * update : `scoop update`
 * debug `scoop config debug $true`
 
 Application
+* check if available and get buckets : `scoop search $APPLICATION`
 * install : `scoop install $APPLICATION`
 * update : `scoop update $APPLICATION`
 * uninstall <APP> : `scoop uninstall $APPLICATION`
