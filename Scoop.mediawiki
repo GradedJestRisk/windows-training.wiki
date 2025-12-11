@@ -1,23 +1,25 @@
-SDK installer for Windows
+# Scoop
 
-= General =
+[Why Scoop over Chocolatey ?](https://github.com/ScoopInstaller/Scoop/wiki/Chocolatey-and-Winget-Comparison)
+
+Works in Git Bash
 
 Handful:
-* install Scoop (from PowerShell CLI): <code> iex (new-object net.webclient).downloadstring('https://get.scoop.sh') </code>
-* check installed apps <code> scoop list </code>
-* check if <APP> available and get bucketsping : <code> scoop search <APP> </code>
-* add bucket (if not already added): <code> scoop bucket add extras </code>
-* install <APP> : <code> scoop install <APP> </code>
-* update <APP>: <code> scoop update <APP> </code>
-* update Scoop : <code> scoop update </code>
-* uninstall <APP> : <code> scoop uninstall <APP> </code>
+* install Scoop (from PowerShell CLI): ` iex (new-object net.webclient).downloadstring('https://get.scoop.sh') </code>
+* check installed apps `scoop list`
+* check if <APP> available and get buckets : `scoop search <APP> `
+* add bucket (if not already added): `scoop bucket add extras `
+* install <APP> : `scoop install <APP>`
+* update <APP>: `scoop update <APP>`
+* update Scoop : `scoop update`
+* uninstall <APP> : `scoop uninstall <APP>`
 
-= Repositories =
-Main in <code>$HOME/scoop/apps/</code>
+## Repositories
+Main in `$HOME/scoop/apps/`
 
-= Java =
-<pre>
+## Java
+```
 scoop bucket add java
 scoop install openjdk
 java -version
-</pre>
+```
