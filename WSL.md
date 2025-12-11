@@ -3,7 +3,8 @@
 ## Features
 
 Work:
-- Z
+- git, except global `.gitignore`
+- [rupa/z](https://github.com/rupa/z/tree/master)
 
 Don't work:
 - snap
