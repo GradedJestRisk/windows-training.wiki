@@ -1,5 +1,14 @@
 # WSL
 
+## Features
+
+Work:
+- Z
+
+Don't work:
+- snap
+
+
 ## Default user
 
 Edit configuration.
