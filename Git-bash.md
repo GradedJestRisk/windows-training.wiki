@@ -2,11 +2,10 @@
 
 ## Install
 
-
 It should be installed there
 `C:\Users\$USER\AppData\Local\Programs\Git`
 
-## fzf
+## fzf (improved Ctrl+R)
 
 Install fzf using scoop
 ```
@@ -23,7 +22,7 @@ Test with Ctrl+R
 git
 ```
 
-## z
+## z (improved cd)
 
 Download [shell script](https://github.com/rupa/z/blob/master/z.sh)
 
@@ -37,19 +36,29 @@ Test
 z
 ```
 
-## Autocomplete (autosuggestions)
+## oh my bash
 
-https://github.com/zsh-users/zsh-autosuggestions
+To get 
+- themes
+- suggestions ?
+
+[Reference](https://github.com/ohmybash/oh-my-bash)
 
 ## zsh
 
-https://dominikrys.com/posts/zsh-in-git-bash-on-windows/
+I haven't been able to make it work:
+- https://dominikrys.com/posts/zsh-in-git-bash-on-windows/
+- https://gist.github.com/glenkusuma/7d7df65a89e485ec2f4690fdc88fffd6
 
-https://gist.github.com/glenkusuma/7d7df65a89e485ec2f4690fdc88fffd6
+First `zsh`  invocation doesn't prompt for user configuration.
 
-Install oh-my-zsh
+
+## oh-my-zsh
+
+Download `https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh` manually
+
+Execute it
 ```
-https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh
 chmod +x install.sh
 ./install.zsh
 ```
