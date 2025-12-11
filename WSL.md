@@ -50,3 +50,10 @@ set t_vb=
 ````
 
 [Source](https://stackoverflow.com/questions/36724209/disable-beep-in-wsl-terminal-on-windows-10)
+
+## SSH
+
+Start agent
+```shell
+eval `ssh-agent`
+```
