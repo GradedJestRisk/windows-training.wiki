@@ -39,8 +39,10 @@ z
 ## oh my bash
 
 To get 
-- themes
-- suggestions ?
+- plugin: fzf, jump(z)
+- themes: powerbash10k
+
+You don't have [auto-suggestions](https://github.com/ohmybash/oh-my-bash/issues/108)
 
 [Reference](https://github.com/ohmybash/oh-my-bash)
 
