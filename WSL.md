@@ -5,10 +5,11 @@
 Work:
 - git, except global `.gitignore`
 - [rupa/z](https://github.com/rupa/z/tree/master)
+- pulling from GitHub
 
 Don't work:
 - snap
-
+- pushing to Github using https authentication
 
 ## Default user
 
