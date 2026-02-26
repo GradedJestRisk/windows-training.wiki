@@ -68,3 +68,10 @@ Start agent
 ```shell
 eval `ssh-agent`
 ```
+
+## jq
+
+```
+curl -L -o /usr/bin/jq.exe https://github.com/jqlang/jq/releases/latest/download/jq-win64.exe
+```
+https://stackoverflow.com/questions/53967693/how-to-run-jq-from-gitbash-in-windows
